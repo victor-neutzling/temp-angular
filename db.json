@@ -1,0 +1,29 @@
+{
+  "products": [
+    {
+      "title": "coisa[",
+      "id": "1"
+    },
+    {
+      "title": "de cozinha",
+      "id": "Mf_nvw9mf4E"
+    },
+    {
+      "title": "fogao",
+      "id": "FZf8-ELNrfM"
+    },
+    {
+      "title": "geladeira",
+      "id": "OQKGgY5KI_E"
+    },
+    {
+      "title": "123",
+      "id": "iCHgmIJgaXo"
+    },
+    {
+      "title": "produto",
+      "id": "ZvRzszTATdw"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
